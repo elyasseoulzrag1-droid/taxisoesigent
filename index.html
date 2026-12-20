@@ -176,7 +176,24 @@
   align-items: center;
 }
 .hero__img {
-  object-fit: cover;}
+  object-fit: cover;}@media (max-width: 760px) {
+  .hero__img {
+    object-position: 80% center;
+  }
+  .hero__in {
+    padding: 28px 20px;
+  }
+  .hero h1 {
+    font-size: 34px;
+  }
+  .hero__lead {
+    font-size: 15px;
+  }
+  .hero__cta .btn {
+    width: 100%;
+    padding: 12px 16px;
+  }
+}
   /* ---------- vip ---------- */
   .vip{padding-block:38px 20px}
   .vip__panel{
