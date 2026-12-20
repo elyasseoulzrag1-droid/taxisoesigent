@@ -163,7 +163,20 @@
   .fact{font-size:13px; font-weight:300; color:#E3DAD0; display:inline-flex; align-items:center; gap:8px}
   .fact svg{width:14px; height:14px; color:var(--gold-bright)}
   @media (min-width:760px){ .hero__in{padding:62px 48px 50px} }
-
+.hero .wrap {
+  max-width: 100%;
+  padding-inline: 0;
+}
+.hero__card {
+  width: 100%;
+  margin-top: 0;
+  border-radius: 0;
+  min-height: calc(100svh - 66px);
+  display: flex;
+  align-items: center;
+}
+.hero__img {
+  object-fit: cover;}
   /* ---------- vip ---------- */
   .vip{padding-block:38px 20px}
   .vip__panel{
